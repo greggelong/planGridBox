@@ -88,7 +88,9 @@ let cnv; // for canvas
 
 function preload() {
   // Use your own font path on site
-  font = loadFont("/assets/Chunk.otf");
+  font = loadFont(
+    "https://greggelong.github.io/randomGridBox/assets/Chunk.otf"
+  );
   aw = loadImage("aw.jpg");
 }
 
