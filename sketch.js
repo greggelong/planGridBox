@@ -115,6 +115,7 @@ function setup() {
     .style("padding", "12px")
     .style("line-height", "1.4")
     .style("font-family", "monospace");
+  logDiv.position(cx, cy + cnv.height);
 
   // Prologue (optional)
   logBilingual(
@@ -156,6 +157,7 @@ function draw() {
   drawLabels();
 
   // Draw existing placed boxes
+  noStroke();
   for (const b of boxes) {
     drawBoxAt(b.pos, b.size, b.color);
   }
